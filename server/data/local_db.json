@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "_id": "416336d5-0b44-443e-a8fd-323bb8c1dedf",
+      "createdAt": "2026-06-09T13:50:22.263Z",
+      "updatedAt": "2026-06-09T13:53:11.691Z",
+      "username": "Test Merchant",
+      "email": "merchant@test.com",
+      "password": "$2a$10$fEhlFxhtW5qbQGgDeFtxB.yvkLvEppyvDP0ysSMveUsp5dkDl5XnW",
+      "companyName": "Test Merchant Inc",
+      "address": "123 Main St, Bangalore",
+      "phone": "+91 99999 88888",
+      "upiId": "test@upi",
+      "upiName": "Test Merchant"
+    }
+  ],
+  "customers": [
+    {
+      "_id": "09f36185-c12a-4a01-b2b0-37ada822bb6c",
+      "createdAt": "2026-06-09T13:54:45.959Z",
+      "updatedAt": "2026-06-09T13:54:45.959Z",
+      "userId": "416336d5-0b44-443e-a8fd-323bb8c1dedf",
+      "name": "Acme Client",
+      "email": "client@acme.com",
+      "phone": "+91 88888 77777",
+      "address": "456 Office Rd, Bangalore",
+      "company": "Acme Corp"
+    }
+  ],
+  "transactions": [
+    {
+      "_id": "c365a657-57ee-4b68-96a4-ba39f6c06256",
+      "createdAt": "2026-06-09T13:58:13.178Z",
+      "updatedAt": "2026-06-09T13:58:13.178Z",
+      "userId": "416336d5-0b44-443e-a8fd-323bb8c1dedf",
+      "type": "income",
+      "amount": 1770,
+      "category": "Business Revenue",
+      "date": "2026-06-09",
+      "description": "Payment for Invoice #INV-1001",
+      "customerName": "Acme Client"
+    }
+  ],
+  "invoices": [
+    {
+      "_id": "26e89f56-38b2-480f-88ac-47b3b41120fe",
+      "createdAt": "2026-06-09T13:56:54.906Z",
+      "updatedAt": "2026-06-09T13:58:13.176Z",
+      "userId": "416336d5-0b44-443e-a8fd-323bb8c1dedf",
+      "invoiceNumber": "INV-1001",
+      "customerId": "09f36185-c12a-4a01-b2b0-37ada822bb6c",
+      "customerName": "Acme Client",
+      "customerEmail": "client@acme.com",
+      "customerPhone": "+91 88888 77777",
+      "customerAddress": "456 Office Rd, Bangalore",
+      "date": "2026-06-09",
+      "dueDate": "2026-06-24",
+      "items": [
+        {
+          "description": "Software Development",
+          "quantity": 1,
+          "price": 1500,
+          "total": 1500
+        }
+      ],
+      "subtotal": 1500,
+      "taxRate": 18,
+      "taxAmount": 270,
+      "total": 1770,
+      "status": "Paid",
+      "upiUrl": "upi://pay?pa=test@upi&pn=Test%20Merchant&am=1770.00&cu=INR&tn=Inv%20INV-1001",
+      "paymentRef": "UTR1234567890",
+      "paymentConfirmedAt": "2026-06-09T13:58:13.176Z"
+    }
+  ]
+}
